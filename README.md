@@ -37,11 +37,11 @@ O arquivo precisa existir no caminho indicado. A senha do JSON ainda será solic
 
 O GitHub Pages usa normalmente um arquivo chamado `index.html` como entrada do site.
 
-**Atenção:** o arquivo original `admin_graph_auto 2.html` anexado está em texto HTML/JavaScript legível e **não exige senha para abrir o editor**. A senha implementada nele protege os arquivos JSON exportados, não o código nem a interface do programa.
+**Atenção:** o arquivo original `index.html` anexado está em texto HTML/JavaScript legível e **não exige senha para abrir o editor**. A senha implementada nele protege os arquivos JSON exportados, não o código nem a interface do programa.
 
 Se você pretende exigir senha antes de exibir o programa, use o **preparador de senha** fornecido separadamente:
 
-1. Abra localmente `preparador_senha_8_index.html` (a versão do preparador com mínimo de 8 caracteres).
+1. Abra localmente `Preparador.html` (a versão do preparador com mínimo de 8 caracteres).
 2. Digite e confirme sua senha.
 3. Use o botão para gerar o `index.html` com o editor criptografado.
 4. Teste o arquivo gerado em ambiente HTTPS antes de substituí-lo no seu site.
