@@ -77,3 +77,23 @@ O preparador gera um `index.html` criptografado com AES-256-GCM e chave derivada
 ## Observações
 
 O editor é uma ferramenta auxiliar de controle de lançamentos. Verifique valores e informações antes de utilizá-los em relatórios oficiais, financeiros ou contábeis.
+
+<!-- IA-README:INICIO -->
+<!-- codigo-sha256: f4e8d870c7ee0697 -->
+## Documentacao automatica
+
+### Resumo
+O arquivo `index.html` implementa uma interface de autenticação em página única para um editor gráfico protegido
+. O código utiliza criptografia no navegador para descriptografar conteúdo restrito mediante fornecimento de senha. A amostra fornecida pode estar incompleta.
+
+### Funcionalidades
+- **Tela de Login:** Interface centralizada para inserção de senha de acesso.
+- **Descriptografia Local:** Processo de decodificação executado diretamente no cliente após validação da senha.
+- **Gerenciamento de Sessão:** Inclusão dinâmica de um botão para encerrar a sessão e recarregar o estado protegido.
+- **Tratamento de Erros:** Exibição de mensagens de erro para senhas incorretas ou incompatibilidade de ambiente.
+
+### Tecnologias
+- **HTML5 e CSS3:** Estruturação e estilização do painel de acesso.
+- **JavaScript (ES6+):** Manipulação do DOM e lógica de eventos.
+- **Web Crypto API:** Utilizada para operações criptográficas nativas no navegador.
+<!-- IA-README:FIM -->
