@@ -79,21 +79,21 @@ O preparador gera um `index.html` criptografado com AES-256-GCM e chave derivada
 O editor é uma ferramenta auxiliar de controle de lançamentos. Verifique valores e informações antes de utilizá-los em relatórios oficiais, financeiros ou contábeis.
 
 <!-- IA-README:INICIO -->
-<!-- codigo-sha256: f4e8d870c7ee0697 -->
+<!-- codigo-sha256: 7f47d8074735916f -->
 ## Documentacao automatica
 
 ### Resumo
-O arquivo `index.html` implementa uma interface de autenticação em página única para um editor gráfico protegido
-. O código utiliza criptografia no navegador para descriptografar conteúdo restrito mediante fornecimento de senha. A amostra fornecida pode estar incompleta.
+Esta amostra contém um arquivo HTML de acesso protegido para um editor gráfico. O código exige a inserção de uma senha para descriptografar e exibir o conteúdo principal da página por meio de criptografia no navegador. *(Nota: O código fornecido está incompleto e contém trechos omitidos).*
 
 ### Funcionalidades
-- **Tela de Login:** Interface centralizada para inserção de senha de acesso.
-- **Descriptografia Local:** Processo de decodificação executado diretamente no cliente após validação da senha.
-- **Gerenciamento de Sessão:** Inclusão dinâmica de um botão para encerrar a sessão e recarregar o estado protegido.
-- **Tratamento de Erros:** Exibição de mensagens de erro para senhas incorretas ou incompatibilidade de ambiente.
+- **Tela de Login Protegida**: Interface de autenticação com campo de senha.
+- **Descriptografia no Lado do Cliente**: Utiliza a API `crypto.subtle` (AES-256-GCM com PBKDF2) para desbloquear o conteúdo protegido mediante senha correta.
+- **Ger
+enciamento de Sessão**: Adiciona um botão flutuante para encerrar a sessão e recarregar a página, exigindo a senha novamente.
+- **Tratamento de Erros**: Exibe mensagens para senhas incorretas ou navegadores sem suporte a HTTPS/criptografia.
 
 ### Tecnologias
-- **HTML5 e CSS3:** Estruturação e estilização do painel de acesso.
-- **JavaScript (ES6+):** Manipulação do DOM e lógica de eventos.
-- **Web Crypto API:** Utilizada para operações criptográficas nativas no navegador.
+- HTML5
+- CSS3 (com estilização embutida)
+- JavaScript moderno (`async/await`, API Web Crypto)
 <!-- IA-README:FIM -->
